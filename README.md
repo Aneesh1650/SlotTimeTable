@@ -163,7 +163,8 @@ urlpatterns = [
 
 
 ## OUTPUT
-![Uploading FWAD EXP 4.png…]()
+<img width="2688" height="1512" alt="FWAD EXP 4" src="https://github.com/user-attachments/assets/e264c265-4a27-4acd-bcbd-9830558fac0e" />
+
 
 
 ## RESULT
